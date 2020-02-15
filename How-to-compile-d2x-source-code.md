@@ -7,8 +7,8 @@ This is a quick guide which helps you to compile d2x-cios correctly.
 *REQUIREMENTS*:
 
 * !DevkitPro environment, get it with the [devkitpro installer](http://www.sourceforge.net/projects/devkitpro/files/latest/download).
-* [devkitARM r32](http://mirror.transact.net.au/pub/sourceforge/d/project/de/devkitpro/devkitARM/previous/devkitARM_r32-win32.exe).
-* Stripios from [here](http://usbloader-gui.googlecode.com/svn/branches/ehcmodule_rodries/stripios/stripios.exe) or compile it by yourself (see the utils folder into svn repository).
+* devkitARM r32.
+* Stripios from [here](https://sourceforge.net/p/usbloadergx/code/HEAD/tree/branches/ehcmodule_rodries/stripios/stripios.exe) or compile it by yourself ([code](https://sourceforge.net/p/usbloadergx/code/HEAD/tree/branches/ehcmodule_rodries/stripios/)).
 * Gawk from [here](http://gnuwin32.sourceforge.net/packages/gawk.htm).
 
 *PREPARATION*:
@@ -27,8 +27,8 @@ Then it should compile d2x v6 final. The compiled files can be found in the "bui
 
 *REQUIREMENTS*:
 
-* [devkitARM r32 x86](http://mirror.transact.net.au/pub/sourceforge/d/project/de/devkitpro/devkitARM/previous/devkitARM_r32-i686-linux.tar.bz2).
-* Stripios from [here](http://www.multiupload.com/AW7S2SAMJX) or compile it by yourself (see the utils folder into svn repository).
+* devkitARM r32 x86
+* Stripios from [here](https://sourceforge.net/p/usbloadergx/code/HEAD/tree/branches/ehcmodule_rodries/stripios/)
 * Gawk using "sudo apt-get install gawk".
 
 *PREPARATION*:
