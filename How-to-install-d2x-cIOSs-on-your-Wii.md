@@ -10,7 +10,7 @@ The recommended configuration: **249** base 56, **250** base 57
 
 ### ModMii
 
-- Download and install ModMii v4.8.1 or higher on your PC. Download link: [ModMii for Windows](http://gbatemp.net/topic/207126-modmii-for-windows)
+- Download and install ModMii v4.8.1 or higher on your PC. Download link: [ModMii for Windows](https://modmii.github.io)
 - From ModMii's Main Menu, enter "4", then "beta"
 - Select the d2x beta you want to build
 - Mark some or all d2x cIOSs for download (i.e. "d2x")
